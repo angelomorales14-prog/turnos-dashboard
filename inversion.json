@@ -1,7 +1,7 @@
 {
-  "delta": 0.5,
-  "estado": "SIN INVERSION",
-  "inversion": false,
-  "hora": "22:00",
-  "fecha": "30-12-26"
+  "delta": 2.4,
+  "estado": "CON INVERSION",
+  "inversion": true,
+  "hora": "06:00",
+  "fecha": "31-12-26"
 }
